@@ -1,9 +1,0 @@
-Olist E-Commerce Power BI Dashboard
-
-This folder contains the Power BI dashboard file
-and the published dashboard link.
-
-Dashboard Pages:
-1. Sales Performance
-2. Customer Insights
-3. Delivery Performance
