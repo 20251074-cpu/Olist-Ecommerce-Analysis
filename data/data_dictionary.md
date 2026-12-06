@@ -1,25 +1,47 @@
-# Olist E-Commerce Data Dictionary
+# Olist E-Commerce Dataset – Data Dictionary
 
-## Project Dataset
+## 1. Project Dataset
 
-Source: Brazilian Olist E-Commerce Dataset.
+**Dataset Name:** Brazilian E-Commerce Public Dataset by Olist
 
-## CSV Files Used
+**Source:** Kaggle
 
-| Dataset | Description |
+**Dataset Link:** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+**Description:**  
+This dataset contains information about orders, customers, products, payments, reviews, sellers, and delivery details from the Olist Brazilian e-commerce platform.
+
+## 2. Dataset Files
+
+| CSV File | Description |
 |---|---|
-| olist_customers_dataset.csv | Customer information |
-| olist_orders_dataset.csv | Order details and status |
-| olist_order_items_dataset.csv | Products purchased in orders |
-| olist_order_payments_dataset.csv | Payment information |
-| olist_order_reviews_dataset.csv | Customer reviews |
-| olist_products_dataset.csv | Product information |
-| olist_geolocation_dataset.csv | Geographic information |
-| product_category_name_translation.csv | Product category translations |
+| olist_orders_dataset.csv | Order details, purchase timestamps, approval and delivery information |
+| olist_order_items_dataset.csv | Products purchased in each order, seller details, prices and freight |
+| olist_order_payments_dataset.csv | Payment methods, installments and payment values |
+| olist_order_reviews_dataset.csv | Customer reviews and review scores |
+| olist_customers_dataset.csv | Customer IDs, locations and ZIP codes |
+| olist_products_dataset.csv | Product IDs, categories, dimensions and weight |
+| olist_geolocation_dataset.csv | Geographic coordinates and ZIP code information |
+| product_category_name_translation.csv | Portuguese-to-English product category translations |
 
-## Data Processing
+## 3. Data Usage
 
-- Data imported into PostgreSQL.
-- Data cleaning and transformation using SQL.
-- Exploratory analysis using R.
-- Visualization using Power BI.
+The dataset was used for:
+
+- SQL data cleaning and transformation.
+- Customer and product analysis.
+- Sales and revenue analysis.
+- Order and payment analysis.
+- Delivery performance analysis.
+- Customer satisfaction analysis.
+- R-based exploratory data analysis and visualizations.
+- Power BI dashboard development.
+
+## 4. Data Processing
+
+The CSV files were imported into PostgreSQL for data preparation and SQL analysis. R was used for data cleaning, exploratory analysis and visualizations. The prepared data was then used for Power BI reporting.
+
+## 5. Dataset Credit
+
+All dataset credit goes to Olist and the original Kaggle dataset contributors.
+
